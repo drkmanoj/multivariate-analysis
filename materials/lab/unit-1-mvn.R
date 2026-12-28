@@ -1,0 +1,16 @@
+# UNIT I | Multivariate normal distribution (MVN)
+# Uses simulated teaching data; no personal/student records.
+set.seed(2027)
+mu <- c(0, 0)
+Sigma <- matrix(c(1, 0.7, 0.7, 1.5), nrow = 2)
+stopifnot(all(eigen(Sigma, symmetric=TRUE)$values > 0))
+X <- MASS::mvrnorm(n=1000, mu=mu, Sigma=Sigma)
+colnames(X) <- c("X1", "X2")
+cat("Sample mean vector:\n"); print(colMeans(X))
+cat("Sample covariance matrix:\n"); print(cov(X))
+cat("Correlation matrix:\n"); print(cor(X))
+# Linear combination a'X: theoretical mean a'mu and variance a'Sigma a
+a <- c(2, -1)
+cat("Theoretical mean of a'X:", sum(a * mu), "\n")
+cat("Theoretical variance of a'X:", drop(t(a) %*% Sigma %*% a), "\n")
+plot(X, pch=19, col=rgb(0.1,0.3,0.7,0.25), main="Simulated bivariate normal data")

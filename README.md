@@ -25,3 +25,8 @@ Open `interactive-demos.html` to use five self-contained browser demonstrations:
 
 ## Self-assessment
 Open `self-assessment.html` for a 15-question, unit-wise multiple-choice practice quiz. Students can filter by unit, submit answers, review explanations and reset an attempt. Scores are calculated in the browser and are not stored or transmitted.
+
+
+## R & Python Practical Laboratory
+
+Open `practical-lab.html` for unit-wise R and Python scripts, setup guidance, a synthetic CSV teaching dataset, and a suggested lab-record format. The practicals are introductory and explicitly identify syllabus areas requiring future expansion.
