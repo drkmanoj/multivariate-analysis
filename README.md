@@ -19,3 +19,6 @@ The examples use simulated data for teaching. Review assumptions and validate an
 
 ## Visual learning aids
 Each of the five unit pages includes a conceptual diagram to support classroom explanation: multivariate normal contours; sampling-to-inference workflow; Mahalanobis distance; covariance-to-correlation transformation; and a map of multivariate methods and their purposes.
+
+## Interactive laboratory
+Open `interactive-demos.html` to use five self-contained browser demonstrations: bivariate normal contours, covariance and correlation, Mahalanobis distance, principal component directions, and an illustrative hierarchical-clustering dendrogram. No server, build step, or external JavaScript library is required.
