@@ -1,13 +1,21 @@
-# Multivariate Analysis Course Website
+# Multivariate Analysis Course Hub
 
-Standalone GitHub Pages site for the M.Sc. Statistics course (2026–27).
+Standalone GitHub Pages course website for the M.Sc. Statistics course **Multivariate Analysis** (syllabus version 2026–27).
 
 ## Publish
-Upload the contents of this folder to the root of the `multivariate-analysis` repository, then enable GitHub Pages from `main` / root.
+1. Upload the contents of this folder to the root of the `multivariate-analysis` repository.
+2. In GitHub, open Settings → Pages.
+3. Select Deploy from a branch, `main`, and `/ (root)`.
 
-## Available modules
-- Unit I: Multivariate Normal Distribution
-- Unit II: Sampling, Estimation and Inference
-- Unit III: Hotelling’s T² and Mahalanobis D²
+## Unit pages
+- `units/unit-1.html` through `units/unit-5.html`
 
-Unit III includes lecture notes, worked examples, assumptions, R and Python practicals, and practice questions.
+## Unit V practical files
+- `materials/unit-5/unit-5-r-practical.R`
+- `materials/unit-5/unit-5-python-practical.py`
+
+The examples use simulated data for teaching. Review assumptions and validate analyses on appropriate datasets before drawing substantive conclusions.
+
+
+## Visual learning aids
+Each of the five unit pages includes a conceptual diagram to support classroom explanation: multivariate normal contours; sampling-to-inference workflow; Mahalanobis distance; covariance-to-correlation transformation; and a map of multivariate methods and their purposes.
