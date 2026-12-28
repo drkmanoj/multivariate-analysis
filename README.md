@@ -22,3 +22,6 @@ Each of the five unit pages includes a conceptual diagram to support classroom e
 
 ## Interactive laboratory
 Open `interactive-demos.html` to use five self-contained browser demonstrations: bivariate normal contours, covariance and correlation, Mahalanobis distance, principal component directions, and an illustrative hierarchical-clustering dendrogram. No server, build step, or external JavaScript library is required.
+
+## Self-assessment
+Open `self-assessment.html` for a 15-question, unit-wise multiple-choice practice quiz. Students can filter by unit, submit answers, review explanations and reset an attempt. Scores are calculated in the browser and are not stored or transmitted.
