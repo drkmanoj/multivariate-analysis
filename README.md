@@ -30,3 +30,9 @@ Open `self-assessment.html` for a 15-question, unit-wise multiple-choice practic
 ## R & Python Practical Laboratory
 
 Open `practical-lab.html` for unit-wise R and Python scripts, setup guidance, a synthetic CSV teaching dataset, and a suggested lab-record format. The practicals are introductory and explicitly identify syllabus areas requiring future expansion.
+
+## Unit-wise lecture notes
+Open `lecture-notes/index.html` for concise notes covering Units I–V. Each unit page includes core concepts, formulae, a worked procedure or example, and review prompts. Use the browser Print command to save as PDF.
+
+## Complete course content
+Open `course-content/index.html` for the expanded five-unit M.Sc. course content. Each unit page follows the 2026–27 syllabus topics and includes explanations, key results and study notes.
