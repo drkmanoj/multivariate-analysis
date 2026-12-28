@@ -23,3 +23,12 @@ The expected website address is:
 Edit `index.html` to add approved syllabus details and links to notes, slides, datasets and assignments. Upload course files into folders such as `materials/notes/`, `materials/slides/`, and `materials/practicals/`, then replace the placeholder email links with direct file links.
 
 The module list is a general learning outline, not a substitute for the officially approved syllabus.
+
+
+## Unit I materials
+
+- Lecture notes: `units/unit-1.html` (also available at `/units/unit-1.html`).
+- R practical: `materials/unit-1/unit-1-r-practical.R`.
+- Python practical: `materials/unit-1/unit-1-python-practical.py`.
+
+The notes follow Unit I of the supplied M.Sc. Statistics syllabus (2026–27).
